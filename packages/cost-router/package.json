@@ -26,8 +26,8 @@
   },
   "dependencies": {
     "@agent-platform/core": "workspace:*",
-    "drizzle-orm": "^0.45.3",
-    "ioredis": "^6.0.0",
+    "drizzle-orm": "^0.45.4",
+    "ioredis": "^6.1.0",
     "pg": "^8.23.1",
     "prom-client": "^15.1.3",
     "yaml": "catalog:",
